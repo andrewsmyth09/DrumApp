@@ -1,0 +1,26 @@
+body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #222;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .drum-button {
+      background-color: #ff4444;
+      border: none;
+      color: white;
+      padding: 40px 60px;
+      font-size: 2rem;
+      border-radius: 15px;
+      cursor: pointer;
+      box-shadow: 0 8px #bb2222;
+      transition: all 0.1s ease-in-out;
+    }
+
+    .drum-button:active {
+      box-shadow: 0 4px #bb2222;
+      transform: translateY(4px);
+    }

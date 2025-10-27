@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Drum Kit - Kick</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <!-- Drum button -->
+  <button id="kickButton" class="drum-button">Kick</button>
+
+  <!-- Preload the kick drum sound from a royalty-free online source -->
+  <audio 
+    id="kickSound" 
+    src="http://soundbible.com/grab.php?id=716&type=wav" 
+    preload="auto">
+  </audio>
+
+  <script>
+    // Get references to the button and audio elements
+    const kickButton = document.getElementById('kickButton');
+    const kickSound = document.getElementById('kickSound');
+
+    // When the button is clicked, play the kick sound
+    kickButton.addEventListener('click', () => {
+      // Rewind the sound to the start in case it's still playing
+      kickSound.currentTime = 0;
+      kickSound.play();
+    });
+  </script>
+
+</body>
+</html>
